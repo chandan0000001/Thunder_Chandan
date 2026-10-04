@@ -1,41 +1,47 @@
 
 function fifth(){
-  console.log("fifthh function is called");
+  console.log("fifth");
 }
 
 
 
-function fourth(b){
+function fourth(){
+  console.log("Fourth");
+  fifth();
+}
+
+
+
+
+function Third(){
+  let b = 0 ;
+  console.log("Third" , b );
+  fourth();
+}
+
+
+
+function Second(){
+  console.log("Second");
+    Third();
   
-    console.log("fourth function is called",b);
-    fifth();
 }
 
 
-
-function third(){
-   
-    let b = 8;
-    console.log("Thirde function is called",b);
-    fourth(b);
-}
-
-
-function second(){
-  console.log("scond function is called");
-
-  third();
-}
 
 
 function first(){
-  console.log("First function is called");
-
-  second();
+  console.log("First ")
+  Second();
 }
 
-
 first();
+
+
+
+
+
+
 
 
 

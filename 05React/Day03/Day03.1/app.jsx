@@ -1,39 +1,30 @@
-import React from "react"
-import ReactDOM from "react-dom/client"
+import React from 'react';
+import ReactDOM from 'react-dom/client';
 
-// H
 
-function Hello(){
-
-    return(
-        <>
-        I am the best
-        </>
-    )
-}
-
-//Heade ...
 function Header(){
-    
+
+
     return (
         <>
-        <h1>Welcome to Strike Platform</h1>
-        <h2>Here we sell courses</h2>
+        <h1>Wealcome to Chandan Era</h1>
+        <h2>Here we sell Drugs</h2>
         </>
     )
 }
+
 
 function Main(){
 
     return (
         <>
-        <p>Here we are going to talk about strike what course we offer</p>
+        <p>Here we are going to morphin and drugs realted product </p>
         <ul>
-            <li>Web Devlopment</li>
-            <li>DSA</li>
-            <li>GenAI</li>
-            <li>Deep Learning</li>
-            <li>Devops</li>
+            <li>Morphin</li>
+            <li>Bear</li>
+            <li>Soda</li>
+            <li>Drugs</li>
+            <li>Petrol</li>
         </ul>
         </>
     )
@@ -42,25 +33,25 @@ function Main(){
 
 function Footer(){
 
-    return (
+    return(
         <>
-            <h3>I am footer of Strike</h3>
+        <h3>I am Footer OF Chandan Era Platform</h3>
         </>
     )
 }
-
 
 function App(){
 
     return (
         <>
+        {/* Header() //it willl treated as text */}
         <Header/>
         <Main/>
-        <Footer/>
+        {Footer()}  
+        {/* here we set curly bracjket  so footer allowed an above Header is not allowed  */}
         </>
     )
 }
 
-
-const root = ReactDOM.createRoot(document.getElementById("root"));
+const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(<App/>);
