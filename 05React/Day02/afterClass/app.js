@@ -1,79 +1,90 @@
-
-
-//this is called JSX java script xml format 
-//babel is converter 
-// const element = <h1>Hello Chandan</h1>;
-// const element2 = <div>I am the legent</div>
-
- // const element3 = <div>
-// <h1>Hello Chandan</h1>
-// <div>I am the legend</div>
-// </div>
-
-//old method
-// const root = document.getElementById('root');
+//This is JSX <Javascript xm format>
+// const element = <h1>Hello This is Chandan</h1>
+// const div = document.getElementById('root');
 // ReactDOM.render(element,root);
+//this is old above 
 
-//new method
+
+
+//new method 
+// const element = <h1>Hello This is Chandan</h1>
+// const element2 =  <h2>HELLO</h2>
+// const element3  = <>
+// <h1>Hello This is Chandan</h1>
+// <h2>HELLO</h2>
+
+// </>
 // const root = ReactDOM.createRoot(document.getElementById('root'));
-// root.render(App());
+// root.render(element3);
 
 
-// react componet :  Function 
-// number, string, array: Inko display kar deta hai
-// true, false, null, ismein error nahi dega, leking kuch display nahi karayega
-//Object error phekega 
+
+
+
+// // React components : Function 
+
 // function App(){
-//     //write the code here 
 //     let a = 10;
 //     let b = 20;
 //     let c = a+b;
-//     console.log(c);
-//     return <h1>Hello Chandan {c} and {21*2} and {null} {true} {false} This is array - {[10,34,2,4,55]} Object not allowed  jsx  {<p>Lorem paragraph</p>}</h1>
+//     return <h1>This React function is return JSX {c}  {[10,20,3]} {<h2>HUaaaaa</h2>}  
+//     </h1> //{c} is 30 it is shows the dynamic respective value  , Array Possible buut not possible for object  , true , false , {Object shows array }
+
 // }
 // const root = ReactDOM.createRoot(document.getElementById('root'));
-// root.render(App());
+// root.render(App())
 
 
-// //login logout button 
-// function log(){
+
+// function Buttonx(){
 //     const isLoggedIn = true;
-//     return <h3>Hello please {isLoggedIn? <h2>logout</h2> :<h2>Login</h2>} </h3>
+//     return <h1> {isLoggedIn ? <h2>LogOut</h2> : <h2>Login</h2>}</h1>
+
 // }
 // const root = ReactDOM.createRoot(document.getElementById('root'));
-// root.render(log());
+// root.render(Buttonx())
 
 
 
-
-
-
-
-// function hello(){
-//     return  <>
-//     <h1>Hello bhaii </h1>
-//     <h3>Match laga de bhaii </h3>
-//     </>
+// function Hello(){
+//     return (<>
+//     <h1>hahahahahahhh</h1>
+//     <h2>Mewwwwwww</h2>
+//     </>)
 // }
-// const element = <hello/>;
-// const element2 = <h2>Heloo i am HTML element</h2>
+
 // const root = ReactDOM.createRoot(document.getElementById('root'));
-// root.render(element2());
+// root.render(Hello())
 
 
 
-
-
-
-//props 
 function Hello(props){
-        return  <>
-        <h1>Hello bhaii </h1>
-        <h3>Match laga de bhaii </h3>
-        <h4>Hello{props.name} and his age is {props.age}</h4>
-        </>
-    }
-// const element = hello({name:"Chandan",age:20});
-const element = <Hello name="Chandan" age={20} />;
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(element);
+    return (
+    <>
+        <h2>Hello {props.name} and his age {props.age} {props.children}</h2>
+
+        <h4>
+            {props.children}
+        </h4>
+    </>
+    
+    );
+
+}
+//Discuss Props 
+//normal js function call
+const element = Hello({
+    name:"Chandan",
+    age:20
+})
+//react componetnt rendering children 
+const anotherElemet = (
+    <Hello name="Subham" age={20}  >
+    I am children
+    </Hello>
+);
+console.dir(anotherElemet);
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+// root.render(element) 
+root.render(anotherElemet);

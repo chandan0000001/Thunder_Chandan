@@ -1,57 +1,49 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
+import React from "react"
+import ReactDOM from "react-dom/client"
 
 
 function Header(){
 
-
     return (
-        <>
-        <h1>Wealcome to Chandan Era</h1>
-        <h2>Here we sell Drugs</h2>
-        </>
+
+        <h1>Hello man how are you ? This is Header </h1>
+
     )
 }
 
-
 function Main(){
+        return (
+            <p>
+                Here we are going to Pragraph LAMO EGG 
+                <ul>
+                    <li>DSA</li>
+                    <li>Deep Learning</li>
+                    <li>Devopus</li>
+                    <li>Chai</li>
+                    <li>Dosa</li>
 
-    return (
-        <>
-        <p>Here we are going to morphin and drugs realted product </p>
-        <ul>
-            <li>Morphin</li>
-            <li>Bear</li>
-            <li>Soda</li>
-            <li>Drugs</li>
-            <li>Petrol</li>
-        </ul>
-        </>
-    )
+                </ul>
+            </p>
+        )
 }
 
 
 function Footer(){
 
     return(
-        <>
-        <h3>I am Footer OF Chandan Era Platform</h3>
-        </>
+        <h3>I am Footer of this website</h3>
     )
 }
+
 
 function App(){
 
-    return (
-        <>
-        {/* Header() //it willl treated as text */}
-        <Header/>
-        <Main/>
-        {Footer()}  
-        {/* here we set curly bracjket  so footer allowed an above Header is not allowed  */}
-        </>
-    )
+    return <>
+    <Header/> <Main/> <Footer/>
+    </>
 }
 
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(<App/>);
+// root.render(<><Header/> <Main/> <Footer/> </>)
+root.render(<App/>)

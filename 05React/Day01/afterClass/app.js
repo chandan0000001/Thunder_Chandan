@@ -1,111 +1,104 @@
-
-// <h1>Hello Coder Army </h1>
-// const element = document.createElement('h1');
-// element.textContent = "Hello Coder Army";
-// element.id = "first";
-// element.className = "second";
-// element.style.backgroundColor = "pink";
-// element.style.fontSize = "100px";
-// element.style.color = 'brown'
+// React is a JS library 
+//it is a just js object 
+//Lets build your own react 
 
 
-
-// style: {backgroundColor: "pink", fontSize: "100px", color: "brown"}
-
-// const element2 = document.createElement('h2');
-// element2.textContent = "Sab changa si hai";
-// element2.id = "third";
-// element2.className = "second";
-// element2.style.backgroundColor = "purple";
-// element2.style.fontSize = "70px";
-// element2.style.color = 'green'
-
-// attributes = {id:"first", className: "second", style: {backgroundColor: "pink", fontSize: "100px", color: "brown"}}
-
-// element = {id:"first", className:"second",style:{backgroundColor: "pink", fontSize: "100px", color: "brown"} }
+// let h1 = document.createElement('h1')
+// h1.textContent = "Hello chandan";
+// h1.id = "first"
+// h1.class = "second";
+// h1.style.backgroundColor="brown"
+// h1.style.fontSize='100px';
+// h1.style.color="pink"
+// const root = document.getElementById('root')
+// root.append(h1)
 
 
 
 
-// const React = {
-//     createElement: function(tag, attributes,children){
 
-//         const element = document.createElement(tag);
-//         element.textContent = children;
+// let h2 = document.createElement('h1')
+// h2.textContent = "Kon he be tu ?";
+// h2.id = "second"
+// h2.class = "third";
+// h2.style.backgroundColor="blue"
+// h2.style.fontSize='70px';
+// h2.style.color="orange"
+// h1.append(h2)
 
-//             for(const key in attributes){
-//                 if(key=="style"){
-//                     Object.assign(element.style,attributes.style);
-//                 }
-//                 else
-//                 element[key] = attributes[key];
-//             }
-//         return element;
-//     }
+
+//for best approcach we can create function 
+
+// function createElement(tag , attributes , childrean){
+//   const element = document.createElement(tag);
+//   element.textContent = childrean
+    
+//   for(const key in attributes){
+//     if(key == "style")
+//         { 
+// // attributes = {id:"first", className: "second", style: {backgroundColor: "pink", fontSize: "100px", color: "brown"}}
+// // element = {id:"first", className:"second",style:{backgroundColor: "pink", fontSize: "100px", color: "brown"} }
+//             Object.assign(element.style,attributes.style)
+//         }
+//         else {
+//               element[key] = attributes[key];
+//         }
+  
+//   }
+//   //element[id] = attributes["first"]
+//   return element;
 // }
 
 
+// const el1 = createElement( 'h1',{ id: "first",className: "second",style: { color: "yellow" , backgroundColor:"blue" , fontSize:"100px"}},"Hello man I am text");
+
+
+// const root = document.getElementById('root')
+// root.append(el1);
+
+
+
+
+
+
+//RUN manually react laibrary 
+// const root = document.getElementById('root')
+// const React = {
+//         createElement : function (tag , attributes , childrean){
+//         const element = document.createElement(tag);
+//         element.textContent = childrean
+          
+//         for(const key in attributes){
+//           if(key == "style")
+//               { 
+//       // attributes = {id:"first", className: "second", style: {backgroundColor: "pink", fontSize: "100px", color: "brown"}}
+//       // element = {id:"first", className:"second",style:{backgroundColor: "pink", fontSize: "100px", color: "brown"} }
+//                   Object.assign(element.style,attributes.style)
+//               }
+//               else {
+//                     element[key] = attributes[key];
+//               }
+        
+//         }
+//         return element;
+//       }
+// }
 // const ReactDOM = {
-//     render : function(child,parent){
+//     render: function(child,parent){
 //         parent.append(child);
 //     }
 // }
 
+// const el1 = React.createElement( 'h1',{ id: "first",className: "second",style: { color: "yellow" , backgroundColor:"blue" , fontSize:"100px"}},"Hello man I am text");
 
-
-// const React = {
-//     createElement: function(tag,attributes,children){
-//         return {
-//             type: tag,
-//             props: {
-//                 ...attributes,
-//                 children
-//             }
-//         }
-//     }
-// }
-
-// const ReactDOM = {
-//     render: function(reactElement,parent){
-//         const element = document.createElement(reactElement.type);
-
-//         for(const key in reactElement.props){
-//             if(key=="style"){
-//                 Object.assign(element.style,reactElement.props.style)
-//             }
-//             else if(key=="children"){
-//                 element.textContent = reactElement.props.children
-//             }
-//             else{
-//                 element[key] = reactElement.props[key];
-//             }
-//         }
-//         parent.innerHTML = "";
-//         parent.append(element);
-//     }
-// }
-
-
-// const element = React.createElement('h1',{id:"first", className: "second", style: {backgroundColor: "pink", fontSize: "100px", color: "brown"}} ,"Hello Coder Army");
-// const element2 = React.createElement('h2',{id:"third", className: "second", style: {backgroundColor: "brown", fontSize: "70px", color: "green"}} ,"Sab Changa si hai");
-
-// const div = React.createElement('div',null,element,element2);
-
-// const element = <h1>Hello Coder Army</h1>;
-
-
-// const element3 = document.createElement("h1");
-// console.log(element);
-// console.dir(element3);
-
-
-
-
-const root = document.getElementById("root");
-ReactDOM.render(div,root);
+// ReactDOM.render(el1,root);
 
 
 
 
 
+// run by the crossorigin pacjkage 
+const el1 = React.createElement( 'h1',{ id: "first",className: "second",style: { color: "brown" , backgroundColor:"pinkbr" , fontSize:"100px"}},"Hello man I am text");
+
+ReactDOM.render(el1,root);
 

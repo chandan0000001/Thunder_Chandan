@@ -1,17 +1,25 @@
 import { useState } from "react";
 
+function  App(params) {  
 
-function App() {
-let [count,setCount] = useState(0); 
-function incrementNumber(){
+  let [count,setCount] = useState(0);
+
+  function incrementNumber(){
     count++;
+    setCount(count);
+
+  }
+
+  function decrementNumber(){
+    count--;
     setCount(count);
   }
 
-  return (
+    return (
     <>
-  <h1>Counter : {count}</h1>  
+  <h1>Counter : {count}</h1>
   <button onClick={incrementNumber}>Increment</button>
+  <button onClick={decrementNumber}>Decrement</button>
     </>
   )
 }
