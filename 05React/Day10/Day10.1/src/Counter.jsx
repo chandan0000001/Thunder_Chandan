@@ -2,10 +2,7 @@ import { useState } from "react";
 
 
 function Counter({name}){
-   
     const [count,setCount] = useState(0);
-
-
     return(<>
         <div>
         <h1>Counter: {name}</h1>

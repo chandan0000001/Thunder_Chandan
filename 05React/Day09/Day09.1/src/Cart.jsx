@@ -1,32 +1,33 @@
-import { useState } from "react"
+import { useState } from "react";
 
+function Cart (){
 
-function Cart(){
-   
-    const [foodItem, setFoodItem] = useState(["Orange ","Apple ","Banana "]);
-    
+    const [foodIteam , setFoodIteam ] = useState(["Orange "," Apple ","Bannana "]);
 
-    function increment(){
-       
-        setFoodItem([...foodItem, "mango "]);
+    function Increment(){
+
+        setFoodIteam([...foodIteam,"mango"]);
     }
 
+    function Decrement(){
+
+    }
     return (
+
         <>
-        <h1>My Food Item:</h1>
+        <h1>My Food Iteam: </h1>
         <ul>
             {
-                foodItem.map((food,index)=><li key={index}>{food}</li>)
+                foodIteam.map((food)=><li key={food}>{food}</li>)
             }
         </ul>
-        <button onClick={increment}>Increment</button>
-        </>
-    )
+        <button onClick={Increment}>Increment</button>
+        <button onClick={Decrement}>Decrement</button>
 
+        </>
+
+    )
 
 }
 
 export default Cart;
-
-
-

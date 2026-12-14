@@ -16,7 +16,6 @@ import Practice from "./Practice"
 
 function App(){
 
-
     return(
         <>
         <nav>

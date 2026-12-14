@@ -5,7 +5,7 @@ import App from './App.jsx'
 
 import Cart from './Cart.jsx'
 
-// console.log(<h1>Hello Coder Army</h1>)
+// console.log(<h1>Chandan</h1>)
 
 // const element = document.createElement('h1');
 
